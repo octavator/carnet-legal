@@ -1,0 +1,256 @@
+/* Carnet's public pages: support, privacy, terms. Colours from assets/brand/README.md. */
+
+:root {
+  --blue: #1e3a75; /* enamel blue */
+  --green: #2e6a55; /* frame green */
+  --mint: #8ed1b0;
+  --ground: #eef1f5;
+  --card: #ffffff;
+  --ink: #16213a;
+  --muted: #4b5671;
+  --rule: #d6dce6;
+  --link: #1e3a75;
+  --accent: #2e6a55;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0e1422;
+    --card: #16203a;
+    --ink: #e8edf5;
+    --muted: #a9b4c8;
+    --rule: #2b3756;
+    --link: #a9c1f2;
+    --accent: #8ed1b0;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+/* Header: mark, name, language toggle. */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 0 8px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.lang {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--link);
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 6px 14px;
+  min-height: 36px;
+  cursor: pointer;
+}
+
+.lang:hover {
+  border-color: var(--link);
+}
+
+.lang:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Text. */
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 24px 0 4px;
+  color: var(--link);
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin: 40px 0 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+}
+
+h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: 28px 0 6px;
+}
+
+p,
+ul {
+  margin: 0 0 14px;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 2px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.lead {
+  font-size: 1.1rem;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Boxed lists: the short version, the services that receive data, the credits. */
+.box {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 16px 18px 4px;
+  margin: 0 0 16px;
+}
+
+.box ul {
+  margin-bottom: 12px;
+}
+
+dl.services {
+  margin: 0 0 14px;
+}
+
+dl.services dt {
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+dl.services dd {
+  margin: 2px 0 0;
+}
+
+/* Index cards. */
+.cards {
+  display: grid;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 16px 18px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.card:hover {
+  border-color: var(--link);
+}
+
+.card h2 {
+  margin: 0 0 4px;
+  padding: 0;
+  border: 0;
+  color: var(--link);
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Footer. */
+.foot {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-bottom: 8px;
+}
+
+@media (min-width: 600px) {
+  body {
+    font-size: 18px;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

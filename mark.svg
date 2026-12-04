@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-400 -400 800 800">
+  <title>Carnet</title>
+  <!-- assets/brand/symbol.svg (white ticket, mint print) on an enamel blue plate, so it reads on light browser tabs. -->
+  <rect x="-400" y="-400" width="800" height="800" rx="176" fill="#1E3A75"/>
+  <g transform="scale(0.94)">
+    <path transform="translate(17 17) rotate(-12)" fill="#8ED1B0" fill-rule="evenodd" d="M-260 -178L260 -178A40 40 0 0 1 300 -138L300 -72A72 72 0 0 0 300 72L300 138A40 40 0 0 1 260 178L-260 178A40 40 0 0 1 -300 138L-300 72A72 72 0 0 0 -300 -72L-300 -138A40 40 0 0 1 -260 -178ZM0 -106L30.6 -36.1L106.5 -28.6L49.5 22.1L65.8 96.6L0 58L-65.8 96.6L-49.5 22.1L-106.5 -28.6L-30.6 -36.1Z"/>
+    <path transform="translate(-17 -17) rotate(-12)" fill="#FFFFFF" fill-rule="evenodd" d="M-260 -178L260 -178A40 40 0 0 1 300 -138L300 -72A72 72 0 0 0 300 72L300 138A40 40 0 0 1 260 178L-260 178A40 40 0 0 1 -300 138L-300 72A72 72 0 0 0 -300 -72L-300 -138A40 40 0 0 1 -260 -178ZM0 -106L30.6 -36.1L106.5 -28.6L49.5 22.1L65.8 96.6L0 58L-65.8 96.6L-49.5 22.1L-106.5 -28.6L-30.6 -36.1Z"/>
+  </g>
+</svg>

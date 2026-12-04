@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-title-fr="Carnet · Aide">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Carnet · Support</title>
+    <meta
+      name="description"
+      content="Help with Carnet: backing up your diary, moving to a new phone, how alerts work, deleting your data, and how to contact us."
+    />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="./index.html"><img src="./mark.svg" alt="" width="32" height="32" />Carnet</a>
+        <button class="lang" id="lang" type="button" hidden>FR</button>
+      </header>
+
+      <main>
+        <h1 data-fr="Aide">Support</h1>
+        <p
+          class="lead"
+          data-fr="Carnet est fait par une seule personne, et chaque message est lu. Écris à <a href='mailto:theodecagny@hotmail.fr'>theodecagny@hotmail.fr</a>."
+        >
+          Carnet is made by one person, and every message is read. Write to
+          <a href="mailto:theodecagny@hotmail.fr">theodecagny@hotmail.fr</a>.
+        </p>
+        <p
+          data-fr="Le plus simple, depuis l’app&nbsp;: <strong>Réglages › Aide et contact</strong>. Ça ouvre un e-mail avec la version de l’app et celle d’iOS déjà remplies, ce qui aide à trouver un bug plus vite."
+        >
+          The easiest way is from the app: <strong>Settings › Help and contact</strong>. It opens an email with the app
+          version and the iOS version already filled in, which helps find a bug faster.
+        </p>
+
+        <h2 data-fr="Questions fréquentes">Common questions</h2>
+
+        <h3 id="backup" data-fr="Comment sauvegarder mon journal&nbsp;?">How do I back up my diary?</h3>
+        <p
+          data-fr="Ton journal n’existe que sur ton téléphone&nbsp;: en garder une copie, c’est à toi de le faire. Dans <strong>Réglages › Tes données</strong>, touche <strong>Exporter une sauvegarde</strong>. Carnet crée un fichier du genre <code>carnet-backup-2026-12-04.json</code> et ouvre la feuille de partage&nbsp;: enregistre-le dans Fichiers ou iCloud Drive, ou envoie-le-toi."
+        >
+          Your diary lives only on your phone, so keeping a copy is up to you. In
+          <strong>Settings › Your data</strong>, tap <strong>Export a backup</strong>. Carnet creates a file named like
+          <code>carnet-backup-2026-12-04.json</code> and opens the share sheet: save it to Files or iCloud Drive, or send
+          it to yourself.
+        </p>
+        <p
+          data-fr="Le fichier contient tout ton journal, y compris les noms de «&nbsp;Qui était là&nbsp;» et ton domicile, alors garde-le en lieu sûr. Refais un export de temps en temps&nbsp;: chaque fichier est une photo de ton journal à ce moment-là."
+        >
+          The file holds your whole diary, including the names in Who came and your home, so keep it somewhere private.
+          Export again from time to time: each file is a snapshot of your diary at that moment.
+        </p>
+
+        <h3 id="new-phone" data-fr="Comment passer à un nouveau téléphone&nbsp;?">How do I move to a new phone?</h3>
+        <p
+          data-fr="Sur l’ancien téléphone, exporte une sauvegarde (voir plus haut) et mets-la là où le nouveau pourra la trouver&nbsp;: iCloud Drive, AirDrop ou un e-mail à toi-même. Sur le nouveau, installe Carnet et touche <strong>Importer une sauvegarde</strong>, sur le premier écran de l’app ou plus tard dans <strong>Réglages › Tes données</strong>."
+        >
+          On the old phone, export a backup (see above) and put it where the new phone can reach it: iCloud Drive,
+          AirDrop or an email to yourself. On the new phone, install Carnet and tap <strong>Import a backup</strong>, on
+          the welcome screen or later in <strong>Settings › Your data</strong>.
+        </p>
+        <p
+          data-fr="Carnet te montre ce que contient le fichier et te demande avant de remplacer quoi que ce soit, et tu peux annuler juste après. Ensuite, si tu utilises les alertes, vérifie les <strong>Alertes push</strong> dans Réglages&nbsp;: l’autorisation des notifications se donne téléphone par téléphone."
+        >
+          Carnet shows what the file contains and asks before replacing anything, and you can undo right after. Then, if
+          you use alerts, check <strong>Push alerts</strong> in Settings: notification permission is given phone by
+          phone.
+        </p>
+
+        <h3 id="alerts" data-fr="Comment marchent les alertes&nbsp;?">How do alerts work?</h3>
+        <p
+          data-fr="Dans <strong>Suivis</strong>, chaque artiste que tu veux voir a une cloche. Si sa cloche est activée et que les <strong>Alertes push</strong> sont allumées dans Réglages (iOS te demande l’autorisation), Carnet te prévient le matin quand un de ces artistes annonce une nouvelle date près de chez toi, avec un récapitulatif quotidien des nouveaux concerts dans les salles et les genres que tu suis. Un même concert ne t’est signalé qu’une fois."
+        >
+          In <strong>Following</strong>, each artist you want to see has a bell. With the bell on and
+          <strong>Push alerts</strong> turned on in Settings (iOS asks for permission), Carnet tells you in the morning
+          when one of those artists announces a new date near home, plus a daily summary of new shows at the venues and
+          in the genres you follow. The same show is only ever announced once.
+        </p>
+        <p
+          data-fr="Pour les envoyer, le serveur de Carnet garde le jeton push de ton téléphone, ton secteur arrondi à 1&nbsp;km environ, ce que tu suis et ta langue, sous un identifiant anonyme&nbsp;: pas de nom, pas d’e-mail, pas de compte. Ton journal n’est jamais envoyé. Coupe les alertes et tout ça est supprimé aussitôt. Le détail est sur la <a href='./privacy.html#alerts'>page confidentialité</a>."
+        >
+          To send them, Carnet’s server keeps your phone’s push token, your home area rounded to about 1 km, what you
+          follow and your language, under an anonymous ID: no name, no email, no account. Your diary is never sent. Turn
+          alerts off and all of that is deleted at once. The details are on the
+          <a href="./privacy.html#alerts">privacy page</a>.
+        </p>
+
+        <h3 id="delete" data-fr="Comment tout supprimer&nbsp;?">How do I delete everything?</h3>
+        <ul>
+          <li
+            data-fr="<strong>D’abord les alertes.</strong> Si les Alertes push sont activées, coupe-les dans Réglages. Ça supprime aussitôt les données de ton téléphone sur le serveur de Carnet."
+          >
+            <strong>Alerts first.</strong> If Push alerts are on, turn them off in Settings. That deletes your phone’s
+            data on Carnet’s server at once.
+          </li>
+          <li
+            data-fr="<strong>Ensuite l’app.</strong> Maintiens le doigt sur l’icône de Carnet, touche Supprimer l’app et confirme. Ton journal, tes réglages et ton domicile disparaissent du téléphone. Exporte d’abord une sauvegarde si tu risques d’en avoir besoin un jour."
+          >
+            <strong>Then the app.</strong> Touch and hold the Carnet icon, tap Remove App, then Delete App. That erases
+            your diary, your settings and your home from the phone. Export a backup first if you might want it back one
+            day.
+          </li>
+          <li
+            data-fr="<strong>Tes sauvegardes.</strong> Les fichiers exportés restent là où tu les as enregistrés (Fichiers, iCloud Drive, e-mails)&nbsp;: supprime-les là-bas."
+          >
+            <strong>Your backups.</strong> Files you exported stay where you saved them (Files, iCloud Drive, emails):
+            delete them there.
+          </li>
+        </ul>
+        <p
+          data-fr="Tu as déjà supprimé l’app sans couper les alertes&nbsp;? Le serveur arrête d’envoyer des alertes à un téléphone qui n’a plus Carnet, et supprime ses données après 180 jours sans utilisation. Comme Carnet n’a pas de comptes, on ne peut pas retrouver les données d’un téléphone à partir d’un e-mail, mais tu peux nous écrire pour toute question."
+        >
+          Already deleted the app with alerts on? The server stops sending alerts to a phone that no longer has Carnet,
+          and deletes its data after 180 days without use. Since Carnet has no accounts, we can’t find a phone’s data
+          from an email, but you can write to us with any question.
+        </p>
+
+        <h2 data-fr="Et la confidentialité&nbsp;?">What about privacy?</h2>
+        <p
+          data-fr="Tout est sur la <a href='./privacy.html'>page confidentialité</a>&nbsp;: ce qui sort de ton téléphone, quand, où ça va, et comment le supprimer. Les règles d’utilisation sont dans les <a href='./terms.html'>conditions</a>."
+        >
+          It is all on the <a href="./privacy.html">privacy page</a>: what leaves your phone, when, where it goes, and how
+          to delete it. The rules of use are in the <a href="./terms.html">terms</a>.
+        </p>
+      </main>
+
+      <footer class="foot">
+        <nav>
+          <a href="./index.html" data-fr="Accueil">Home</a>
+          <a href="./privacy.html" data-fr="Confidentialité">Privacy</a>
+          <a href="./terms.html" data-fr="Conditions">Terms</a>
+          <a href="mailto:theodecagny@hotmail.fr">theodecagny@hotmail.fr</a>
+        </nav>
+        <p data-fr="Carnet, le journal de tes concerts.">Carnet, the diary of your concerts.</p>
+      </footer>
+    </div>
+    <script src="./lang.js"></script>
+  </body>
+</html>
